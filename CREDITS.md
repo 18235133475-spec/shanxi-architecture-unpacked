@@ -2,7 +2,7 @@
 
 ## 项目范围
 
-- 本仓库原创制作脚本采用 [MIT](https://opensource.org/license/mit)。依赖的软件及第三方内容保留各自许可。代码许可不自动覆盖媒体和资料。
+- 本仓库原创制作脚本采用 [MIT](LICENSE)。依赖的软件及第三方内容保留各自许可。代码许可不自动覆盖媒体和资料。
 - 本项目原创模型、影片、音乐、拟音、字幕、画面和制作文档按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans) 分享。请注明项目、作者和来源，说明改动，改编作品以同一许可或兼容许可分享。署名可用「拆解山西古建 · 应县木塔项目贡献者」，并附[项目地址](https://github.com/18235133475-spec/shanxi-architecture-unpacked)。
 - 项目免费分享，不销售素材。上列许可没有增加禁止商业使用的限制。第三方照片、字体、材质和论文数据分别见下。引用的其他文章、视频、图纸和网页由原权利人提供，仓库不为这些外部内容另行授权。
 
@@ -29,7 +29,7 @@
 | [Concrete Floor Worn 02](https://polyhaven.com/a/concrete_floor_worn_02) | Dimitrios Savva | 地面磨耗、条石色差 |
 | [Plaster Grey 04](https://polyhaven.com/a/plaster_grey_04) | Rob Tuytel | 灰泥 |
 
-八项外部素材含六组资产，其中 Rough Wood 含三张贴图。片中文字使用 Noto Serif SC。匾额采用 [LXGW WenKai TC](https://github.com/lxgw/LxgwWenkaiTC) 所需字形轮廓。两者均为 SIL Open Font License 1.1。
+八项外部素材含六组资产，其中 Rough Wood 含三张贴图。片中文字使用 [Noto Serif SC](licenses/Noto-Serif-SC-OFL.txt)。匾额采用 [LXGW WenKai TC](https://github.com/lxgw/LxgwWenkaiTC) 所需字形轮廓，见[字体许可](licenses/LXGW-WenKai-TC-OFL.txt)。两者均为 SIL Open Font License 1.1。
 
 ## 转载影片时的简短署名
 
