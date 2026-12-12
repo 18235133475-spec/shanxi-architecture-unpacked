@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "series": "拆解山西古建",
+  "episode": 1,
+  "title": "应县木塔 · 六道檐，几层塔？",
+  "release": "ep01-v1.0.0",
+  "source_branch": "ep01-production",
+  "licenses": {
+    "original_scripts": "MIT",
+    "original_media_and_docs": "CC-BY-SA-4.0",
+    "third_party": "../../CREDITS.md"
+  },
+  "master": {
+    "video": "ep01-yingxian.mp4",
+    "clean": "ep01-clean.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "frames": 1920,
+    "duration_sec": 80,
+    "audio_sample_rate": 48000,
+    "channels": 2,
+    "narration": false,
+    "captions": "edit/ep01.zh-Hans.srt",
+    "subtitle_cues": 22
+  },
+  "inputs_manifest": "assets.json",
+  "source_geometry": {
+    "blender": "4.5 LTS",
+    "rebuild": "第四版/work/reproduce.py",
+    "nominal_height_m": 65.77,
+    "tilt_by_column": false,
+    "purpose": "educational visualization",
+    "source_range_inclusive": [
+      97,
+      750
+    ]
+  },
+  "compose": {
+    "requires": [
+      "ep01-base-v5.mp4",
+      "ep01-composite.zip"
+    ],
+    "editor": "第六版/code/kinetic.py",
+    "timeline": "第六版/code/image6.py",
+    "camera": "第六版/work/path.json",
+    "score": "第六版/sound/score.py",
+    "export": "第六版/code/release6.py",
+    "verify": "第六版/work/复核.py"
+  },
+  "frame_convention": "zero-based [start,end) in released video, not Blender source ids",
+  "sequence_frames": [
+    [
+      0,
+      60,
+      "仰拍提问"
+    ],
+    [
+      60,
+      312,
+      "数檐与门窗"
+    ],
+    [
+      312,
+      636,
+      "分层与定位"
+    ],
+    [
+      636,
+      708,
+      "进入暗层"
+    ],
+    [
+      708,
+      900,
+      "斜撑、立柱和横木"
+    ],
+    [
+      900,
+      948,
+      "出暗层"
+    ],
+    [
+      948,
+      1032,
+      "找到第五层屋檐"
+    ],
+    [
+      1032,
+      1332,
+      "斗拱"
+    ],
+    [
+      1332,
+      1548,
+      "木销入孔及合拢"
+    ],
+    [
+      1548,
+      1716,
+      "斗拱复位、整塔合拢"
+    ],
+    [
+      1716,
+      1788,
+      "风铎回答问题"
+    ],
+    [
+      1788,
+      1872,
+      "回整塔并落款"
+    ],
+    [
+      1872,
+      1920,
+      "片尾定格"
+    ]
+  ],
+  "events_sec": {
+    "six_eaves": [
+      2.78,
+      3.2,
+      3.62,
+      4.04,
+      4.46,
+      4.88
+    ],
+    "four_hidden_floors": [
+      17.98,
+      18.64,
+      19.29,
+      19.94
+    ],
+    "pin_in_socket": 60.25,
+    "joint_closed": 63.75,
+    "temple_bell": 75.5
+  }
+}

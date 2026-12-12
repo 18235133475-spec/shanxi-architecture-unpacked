@@ -1,0 +1,84 @@
+{
+  "id": "01-yingxian",
+  "release": "ep01-v1.0.0",
+  "base_url": "https://github.com/18235133475-spec/shanxi-architecture-unpacked/releases/download/ep01-v1.0.0/",
+  "unit": "bytes",
+  "files": {
+    "ep01-yingxian.mp4": {
+      "bytes": 141309976,
+      "sha256": "b85fc3da42bec27d30165fe70a2affb611fd567b29d67bd370d778460d194633"
+    },
+    "ep01-clean.mp4": {
+      "bytes": 193284499,
+      "sha256": "e9fae34da5e6c6b7a73221d857fefabc9fe66215d62d73482dad27161a2b2497"
+    },
+    "ep01-edit.zip": {
+      "bytes": 134528838,
+      "sha256": "95333e48e1e186db9cb69c047be6e51c45db9baf74197e858dc7cfcf648b10d1"
+    },
+    "ep01-yingxian.blend": {
+      "bytes": 54535576,
+      "sha256": "6da79f1a67d05254e869f78c97a5a0955a7c95e21ee23c19cc96c77e6037715a"
+    },
+    "ep01-base-v5.mp4": {
+      "bytes": 260676176,
+      "sha256": "3e0611e0a8df1037340d76b9a091650018b4b25776c3cf2e1670b8240b3597e4"
+    },
+    "ep01-composite.zip": {
+      "bytes": 181435321,
+      "sha256": "9470c6cf6a47a4fd1dd9f2acecaba397bbcbbd19966136bd56d0205b0861fbea"
+    },
+    "ep01-materials.zip": {
+      "bytes": 50866368,
+      "sha256": "d8eec633f92355aabe1f62740cac35b1102341320f912345631635fd5196b2bd"
+    },
+    "ep01-render-01.zip": {
+      "bytes": 199795672,
+      "sha256": "4b61bdf6c726c5b7cd7719dfa1c4cc911488cf00f6d9444cfd5ce490cb502e56",
+      "inclusive_frames": [
+        97,
+        205
+      ]
+    },
+    "ep01-render-02.zip": {
+      "bytes": 217747163,
+      "sha256": "0b6304697df8940f48e680e392ebced00fc68af58cbee954a540fc68e8931b8d",
+      "inclusive_frames": [
+        206,
+        314
+      ]
+    },
+    "ep01-render-03.zip": {
+      "bytes": 337681572,
+      "sha256": "3c9da3672f8207d47dee26e85316413c21decb201497eca8feb6c7b7314bf397",
+      "inclusive_frames": [
+        315,
+        423
+      ]
+    },
+    "ep01-render-04.zip": {
+      "bytes": 283056680,
+      "sha256": "be59035045272d8691f3c286732dbc6d2da8c0a96464e96c2162618663231787",
+      "inclusive_frames": [
+        424,
+        532
+      ]
+    },
+    "ep01-render-05.zip": {
+      "bytes": 273885154,
+      "sha256": "e78e126d1c919e68941d0ba44351d080b4a870ecefa1a0e157ba47597dab9365",
+      "inclusive_frames": [
+        533,
+        641
+      ]
+    },
+    "ep01-render-06.zip": {
+      "bytes": 224801553,
+      "sha256": "f16968218ea3ffdab00ed3ad2060ed301195e0c922d85c1d3e882e8da49a1e2c",
+      "inclusive_frames": [
+        642,
+        750
+      ]
+    }
+  }
+}

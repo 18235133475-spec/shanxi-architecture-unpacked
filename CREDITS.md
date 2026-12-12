@@ -14,6 +14,8 @@
 | Charlie fong · [Pagoda of Fogong Temple at Dust](https://commons.wikimedia.org/wiki/File:Pagoda_of_Fogong_Temple_at_Dust.jpg) | hi14.jpg，航拍、台基、片尾和预览，裁切、补景、局部投影、调色与三维合成 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Shi 等 · [Buildings 14 (2024), 1472](https://doi.org/10.3390/buildings14051472) | 取表 1、2 的测量数据，转换单位、累计标高，按规整八边形推算柱网 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
+内槽单边采用李泽辉、赵寿堂等（2021）[《应县木塔平面丈尺假说》表 8](https://m.thepaper.cn/newsDetail_forward_14552300) 的五层实测均值，另行计算规则化柱心。未收录文章和原图。第五层铺作参考[《营造尺和材分制》](https://www.thepaper.cn/newsDetail_forward_17580348)。
+
 实景照片经再取景和合成。塔身拆解、穿入暗层、木件装配、部分环境、飞鸟、配乐和拟音为数字制作。原作者与网站没有为本项目背书。
 
 ## 贴图与字形
