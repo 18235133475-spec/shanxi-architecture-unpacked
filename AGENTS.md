@@ -1,10 +1,14 @@
 # 给接手项目的 AI 和创作者
 
+## 开工前先读
+
+先读完[《制作前必读》](BEFORE_PRODUCTION.md)，再做选题、建模或补拍。新选题先让没看过答案的审片者盲看。三维镜头必须在 Blender 中制作和渲染，未经明确同意不得改用 Python 参数化建模或其他渲染器。试渲、转场、拆解和定稿前，按阶段把实际关键帧发到对话中，发完继续，不等确认。分段交给多个 Agent 独立审片，修改后复审。
+
 ## 从目标反查文件
 
 系列名是「拆解山西古建」。第一集编号 `01-yingxian`，成片以第六版为准。先读本页、[六版复盘](episodes/01-yingxian/docs/retrospective.md)、[复现步骤](REPRODUCE.md) 和 [许可](CREDITS.md)。要实际运行请使用 [ep01-production](https://github.com/18235133475-spec/shanxi-architecture-unpacked/tree/ep01-production) 分支。若当前目录缺少 `tools/assets.py`，先依照复现步骤在新目录获取制作分支。不要把导航页误当作缺失工程文件。
 
-以下路径相对 `episodes/01-yingxian/`。读取 `project.json` 了解场景、时基和镜头，读取 `assets.json` 获取 SHA-256、字节数及公开素材。使用普通 Python 运行后期脚本。只在需要改变三维内容时打开 Blender。
+以下路径相对 `episodes/01-yingxian/`。读取 `project.json` 了解场景、时基和镜头，读取 `assets.json` 获取 SHA-256、字节数及公开素材。仅复用第一集现有底片时，可用普通 Python 运行后期脚本。新增或调整三维镜头须回到 Blender 渲染。
 
 | 需要修改 | 先查看 | 会影响什么 |
 | --- | --- | --- |
