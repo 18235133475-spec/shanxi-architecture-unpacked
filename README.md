@@ -1,4 +1,7 @@
 # 拆解山西古建
+
+> **[制作前必读](BEFORE_PRODUCTION.md)**　准备制作新一集或补拍镜头，请先看选题、Blender 渲染、关键帧展示和多 Agent 审片要求。
+
 **第一集　应县木塔　/　六道檐，几层塔？**
 
 从塔尖往下数，有六道屋檐。再从底层往上数，只有五排门窗。多出来的那道檐在哪儿？还有四层，又藏在了哪儿？
@@ -17,9 +20,9 @@
 | --- | --- |
 | 看成片或剪自己的版本 | [无字片](https://github.com/18235133475-spec/shanxi-architecture-unpacked/releases/download/ep01-v1.0.0/ep01-clean.mp4) · [后期包与四条分轨](https://github.com/18235133475-spec/shanxi-architecture-unpacked/releases/download/ep01-v1.0.0/ep01-edit.zip) · [发布页](https://github.com/18235133475-spec/shanxi-architecture-unpacked/releases/tag/ep01-v1.0.0) |
 | 看模型、改动效或补新机位 | [制作分支](https://github.com/18235133475-spec/shanxi-architecture-unpacked/tree/ep01-production) · [下载制作代码 ZIP](https://github.com/18235133475-spec/shanxi-architecture-unpacked/archive/refs/heads/ep01-production.zip) · [复现指南](REPRODUCE.md) |
-| 让 AI 接手或做下一集 | [AGENTS.md](AGENTS.md) · [项目参数](https://github.com/18235133475-spec/shanxi-architecture-unpacked/blob/ep01-production/episodes/01-yingxian/project.json) · [带校验值的资产清单](https://github.com/18235133475-spec/shanxi-architecture-unpacked/blob/ep01-production/episodes/01-yingxian/assets.json) |
+| 让 AI 接手或做下一集 | [制作前必读](BEFORE_PRODUCTION.md) · [AGENTS.md](AGENTS.md) · [项目参数](https://github.com/18235133475-spec/shanxi-architecture-unpacked/blob/ep01-production/episodes/01-yingxian/project.json) · [带校验值的资产清单](https://github.com/18235133475-spec/shanxi-architecture-unpacked/blob/ep01-production/episodes/01-yingxian/assets.json) |
 
-**只挑自己要的材料。** 公开资产约 2.55 GB。沿用现有运镜重新合成，只需制作代码和约 442 MB 输入，不依赖 Blender。主分支是阅读入口，第一集的可执行文件和镜头数据在 `ep01-production` 分支。GitHub 自动生成的主分支压缩包仅含文档。
+**只挑自己要的材料。** 公开资产约 2.55 GB。仅用第一集已有底片重新合成时，制作代码和约 442 MB 输入即可完成。新增三维镜头必须用 Blender 制作和渲染。主分支是阅读入口，第一集的可执行文件和镜头数据在 `ep01-production` 分支。GitHub 自动生成的主分支压缩包仅含文档。
 
 ## 这次遇到的三个问题
 
